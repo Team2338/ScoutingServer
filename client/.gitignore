@@ -45,3 +45,5 @@ vitest.config.*.timestamp*
 .claude/worktrees
 .nx/polygraph
 .nx/self-healing
+.nx/migrate-runs
+.vitest

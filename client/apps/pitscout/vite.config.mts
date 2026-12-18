@@ -6,7 +6,7 @@ import { nxCopyAssetsPlugin } from '@nx/vite/plugins/nx-copy-assets.plugin';
 import { VitePWA } from 'vite-plugin-pwa';
 
 export default defineConfig({
-	root: __dirname,
+	root: import.meta.dirname,
 	cacheDir: '../../node_modules/.vite/apps/pitscout',
 	server: {
 		open: true,
@@ -33,17 +33,6 @@ export default defineConfig({
 			includeAssets: ['manifest.json', 'logos/*.{png,ico,svg,jpg,gif,webp}']
 		})
 	],
-	// Uncomment this if you are using workers.
-	// worker: {
-	//  plugins: [ nxViteTsPaths() ],
-	// },
-	css: { // TODO: Can remove this block after Vite 6 upgrade
-		preprocessorOptions: {
-			scss: {
-				api: 'modern'
-			}
-		}
-	},
 	build: {
 		outDir: '../../_build/pitscout',
 		emptyOutDir: true,

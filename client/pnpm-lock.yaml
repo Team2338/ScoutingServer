@@ -215,6 +215,9 @@ importers:
       react-router:
         specifier: 7.14.2
         version: 7.14.2(react-dom@19.2.4(react@19.2.4))(react@19.2.4)
+      workbox-precaching:
+        specifier: ^7.4.1
+        version: 7.4.1
     devDependencies:
       '@babel/core':
         specifier: ^7.29.0

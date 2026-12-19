@@ -5,7 +5,7 @@ import { nxViteTsPaths } from '@nx/vite/plugins/nx-tsconfig-paths.plugin';
 import { nxCopyAssetsPlugin } from '@nx/vite/plugins/nx-copy-assets.plugin';
 
 export default defineConfig({
-	root: __dirname,
+	root: import.meta.dirname,
 	cacheDir: '../../node_modules/.vite/apps/analytics',
 	server: {
 		open: true, // Open the browser automatically
@@ -24,17 +24,6 @@ export default defineConfig({
 		nxViteTsPaths(),
 		nxCopyAssetsPlugin(['*.md'])
 	],
-	// Uncomment this if you are using workers.
-	// worker: {
-	//  plugins: [ nxViteTsPaths() ],
-	// },
-	css: { // TODO: Can remove this block after Vite 6 upgrade
-		preprocessorOptions: {
-			scss: {
-				api: 'modern'
-			}
-		}
-	},
 	build: {
 		outDir: '../../_build/analytics',
 		emptyOutDir: true,

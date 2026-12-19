@@ -280,10 +280,10 @@ importers:
         specifier: 10.17.0
         version: 10.17.0(supports-color@7.2.0)
       eslint-plugin-import-x:
-        specifier: ^4.20.3
+        specifier: 4.20.3
         version: 4.20.3(@typescript-eslint/parser@8.76.0(eslint@10.17.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(@typescript-eslint/utils@8.76.0(eslint@10.17.0(supports-color@7.2.0))(supports-color@7.2.0)(typescript@6.0.3))(eslint@10.17.0(supports-color@7.2.0))(supports-color@7.2.0)
       eslint-plugin-react-hooks:
-        specifier: ^7.0.1
+        specifier: 7.1.1
         version: 7.1.1(eslint@10.17.0(supports-color@7.2.0))(supports-color@7.2.0)
       jsdom:
         specifier: ~22.1.0
@@ -292,7 +292,7 @@ importers:
         specifier: 24.1.1
         version: 24.1.1(typescript@6.0.3)
       sass:
-        specifier: ^1.99.0
+        specifier: 1.109.0
         version: 1.109.0
       ts-node:
         specifier: 10.9.2

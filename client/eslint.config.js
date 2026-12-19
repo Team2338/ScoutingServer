@@ -1,5 +1,5 @@
 import nx from '@nx/eslint-plugin';
-import importPlugin from 'eslint-plugin-import';
+import importPlugin from 'eslint-plugin-import-x';
 
 export default [
 	...nx.configs['flat/base'],
@@ -71,7 +71,7 @@ export default [
 			semi: ['error', 'always'],
 			'no-case-declarations': ['warn'],
 
-			'import/no-duplicates': ['warn', { 'prefer-inline': true }],
+			'import/no-duplicates': ['error', { 'prefer-inline': true }],
 
 			/* TypeScript rules */
 			'@typescript-eslint/array-type': [

@@ -43,7 +43,7 @@ export default function TeamDetail(props: IProps) {
 		return <div>{ translate('SELECT_TEAM_VIEW_MORE_DETAILS') }</div>;
 	}
 
-	let gamemodeElements: any = [];
+	let gamemodeElements: React.JSX.Element | React.JSX.Element[];
 	if (team?.stats) {
 		gamemodeElements = Array.from(team.stats.keys())
 			// .toArray() // Not yet implemented in Safari...

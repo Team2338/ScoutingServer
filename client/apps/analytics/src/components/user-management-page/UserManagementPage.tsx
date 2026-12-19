@@ -14,7 +14,7 @@ import {
 import { useEffect, useMemo } from 'react';
 import { useTranslator } from '../../service/TranslateService';
 import { getUsers, updateUserRole, useAppDispatch, useAppSelector } from '../../state';
-import { ErrorOutline } from '@mui/icons-material';
+import { ErrorOutlined } from '@mui/icons-material';
 
 
 const RoleHierarchy: Record<UserRole, number> = {
@@ -63,7 +63,7 @@ export default function UserManagementPage() {
 		return (
 			<main className="page user-management-page">
 				<div className="wrapper error-wrapper">
-					<ErrorOutline id="error-icon" />
+					<ErrorOutlined id="error-icon" />
 					<span>{ translate('FAILED_TO_LOAD_USERS') }</span>
 					<Button
 						className="retry-button"

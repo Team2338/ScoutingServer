@@ -1,12 +1,14 @@
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
-import { nxViteTsPaths } from '@nx/vite/plugins/nx-tsconfig-paths.plugin';
 import { nxCopyAssetsPlugin } from '@nx/vite/plugins/nx-copy-assets.plugin';
 
 export default defineConfig({
+  resolve: {
+    tsconfigPaths: true,
+  },
 	root: import.meta.dirname,
 	cacheDir: '../../node_modules/.vite/libs/shared/engines',
-	plugins: [react(), nxViteTsPaths(), nxCopyAssetsPlugin(['*.md'])],
+	plugins: [react(), nxCopyAssetsPlugin(['*.md'])],
 	test: {
 		watch: false,
 		globals: true,

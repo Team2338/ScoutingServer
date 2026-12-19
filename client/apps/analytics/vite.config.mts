@@ -1,8 +1,7 @@
 /// <reference types='vitest' />
 import { defineConfig } from 'vite';
 import react from '@vitejs/plugin-react';
-import { nxViteTsPaths } from '@nx/vite/plugins/nx-tsconfig-paths.plugin';
-import { nxCopyAssetsPlugin } from '@nx/vite/plugins/nx-copy-assets.plugin';
+import { nxReadySignal } from '@nx/vite/plugins/nx-ready-signal.plugin';
 
 export default defineConfig({
 	root: import.meta.dirname,
@@ -16,13 +15,13 @@ export default defineConfig({
 		port: 4300,
 		host: 'localhost'
 	},
-	resolve: { // Added for @mui
+	resolve: {
+    tsconfigPaths: true, // Added for @mui
 		conditions: ['mui-modern', 'module', 'browser', 'development|production']
 	},
 	plugins: [
 		react(),
-		nxViteTsPaths(),
-		nxCopyAssetsPlugin(['*.md'])
+		nxReadySignal()
 	],
 	build: {
 		outDir: '../../_build/analytics',

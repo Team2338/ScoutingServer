@@ -2,6 +2,7 @@ minimumReleaseAgeStrict: true
 allowBuilds:
   '@parcel/watcher': false
   nx: true
+  unrs-resolver: false
 permissions:
   '@reduxjs/toolkit':
     skills: false

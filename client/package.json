@@ -2,6 +2,8 @@
   "name": "@client/source",
   "version": "0.0.0",
   "type": "module",
+  "packageManager": "pnpm@12.30.1",
+  "private": true,
   "scripts": {
     "analytics:typecheck": "nx typecheck analytics",
     "analytics:build": "nx typecheck analytics && nx build analytics",
@@ -12,7 +14,6 @@
     "pitscout:start": "nx serve pitscout",
     "pitscout:lint": "nx lint pitscout"
   },
-  "private": true,
   "dependencies": {
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",

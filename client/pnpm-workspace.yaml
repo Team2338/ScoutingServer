@@ -1,3 +1,4 @@
+minimumReleaseAgeStrict: true
 allowBuilds:
   '@parcel/watcher': false
   nx: true
